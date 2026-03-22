@@ -148,6 +148,14 @@ class TradingAgentsGraph:
             if reasoning_effort:
                 kwargs["reasoning_effort"] = reasoning_effort
 
+        elif provider == "anthropic":
+            thinking_budget = self.config.get("anthropic_thinking_budget")
+            if thinking_budget:
+                kwargs["thinking_config"] = {
+                    "type": "enabled", 
+                    "budget_tokens": int(thinking_budget)
+                }
+
         return kwargs
 
     def _create_tool_nodes(self) -> Dict[str, ToolNode]:
