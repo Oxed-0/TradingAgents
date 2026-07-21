@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Human Support Finder</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <div class="popup-container">
+    <header class="popup-header">
+      <div class="brand">
+        <img src="icons/icon48.png" alt="Logo" class="logo">
+        <div class="title-group">
+          <h1 id="popTitle">Human Support Finder</h1>
+          <span class="version">v1.0.0</span>
+        </div>
+      </div>
+    </header>
+
+    <div class="status-card" id="statusCard">
+      <span class="status-indicator" id="statusIndicator"></span>
+      <span class="status-text" id="statusText">Checking domain...</span>
+    </div>
+
+    <div class="actions-list">
+      <button id="btnScanNow" class="btn btn-primary">
+        ⚡ Scan current page
+      </button>
+
+      <button id="btnToggleDomain" class="btn btn-secondary">
+        <span id="btnToggleDomainText">Disable on this site</span>
+      </button>
+
+      <button id="btnOpenOptions" class="btn btn-secondary">
+        ⚙️ Options
+      </button>
+
+      <button id="btnSupport" class="btn btn-support">
+        ☕ Support my work
+      </button>
+    </div>
+
+    <footer class="popup-footer">
+      <span>100% Local &amp; Privacy-First</span>
+    </footer>
+  </div>
+
+  <script src="i18n.js"></script>
+  <script src="popup.js"></script>
+</body>
+</html>

@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Human Support Finder - Settings</title>
+  <link rel="stylesheet" href="options.css">
+</head>
+<body>
+  <div class="options-container">
+    <header class="options-header">
+      <img src="icons/icon48.png" alt="Logo" class="logo">
+      <div>
+        <h1 id="optTitle">Human Support Finder Settings</h1>
+        <p class="subtitle" id="optSubtitle">Customize your local Support Path Finder experience.</p>
+      </div>
+    </header>
+
+    <form id="optionsForm" class="options-form">
+      <div class="form-group">
+        <label for="supportUrl" id="lblSupportUrl">Support URL (PayPal.Me or donation page)</label>
+        <input type="url" id="supportUrl" placeholder="https://www.paypal.me/YOUR_USERNAME">
+        <small class="help-text" id="helpSupportUrl">Enter your custom PayPal.Me link. If left default or blank, a polite notice appears.</small>
+      </div>
+
+      <div class="form-group">
+        <label for="preferredLanguage" id="lblLanguage">Preferred Language</label>
+        <select id="preferredLanguage">
+          <option value="auto">Auto (Browser default)</option>
+          <option value="en">English</option>
+          <option value="fr">Français</option>
+        </select>
+      </div>
+
+      <div class="form-group">
+        <label for="theme" id="lblTheme">Extension Theme</label>
+        <select id="theme">
+          <option value="system">System Default</option>
+          <option value="light">Light Mode</option>
+          <option value="dark">Dark Mode</option>
+        </select>
+      </div>
+
+      <div class="form-group checkbox-group">
+        <label>
+          <input type="checkbox" id="autoScan">
+          <span id="lblAutoScan">Auto scan pages</span>
+        </label>
+        <small class="help-text" id="helpAutoScan">Automatically analyze web pages and detect support paths upon page load.</small>
+      </div>
+
+      <div class="form-group checkbox-group">
+        <label>
+          <input type="checkbox" id="searchEngineWarning">
+          <span id="lblSearchEngineWarning">Show search engine warning</span>
+        </label>
+        <small class="help-text" id="helpSearchEngineWarning">Display a warning banner on search engine results pages to verify official links.</small>
+      </div>
+
+      <div class="button-group">
+        <button type="submit" class="btn btn-primary" id="btnSave">Save Settings</button>
+        <button type="button" id="btnReset" class="btn btn-secondary">Reset to Defaults</button>
+      </div>
+    </form>
+
+    <div id="statusMessage" class="status-message"></div>
+  </div>
+
+  <script src="i18n.js"></script>
+  <script src="options.js"></script>
+</body>
+</html>

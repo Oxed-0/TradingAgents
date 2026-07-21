@@ -1,0 +1,176 @@
+/* popup.css - Popup styling for Human Support Finder */
+:root {
+
+  --pop-bg: #ffffff;
+  --pop-panel: #fdfdfd;
+  --pop-text: #1e293b;
+  --pop-muted: #64748b;
+  --pop-border: #e2e8f0;
+  --pop-primary: #6366f1;
+  --pop-primary-hover: #4f46e5;
+
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+
+    --pop-bg: #0f172a;
+    --pop-panel: #1e293b;
+    --pop-text: #f8fafc;
+    --pop-muted: #94a3b8;
+    --pop-border: #334155;
+    --pop-primary: #818cf8;
+    --pop-primary-hover: #6366f1;
+
+  }
+}
+
+[data-hsf-theme="light"] {
+  --pop-bg: #ffffff !important;
+  --pop-panel: #f8fafc !important;
+  --pop-text: #0f172a !important;
+  --pop-muted: #64748b !important;
+  --pop-border: #e2e8f0 !important;
+}
+
+[data-hsf-theme="dark"] {
+  --pop-bg: #1e293b !important;
+  --pop-panel: #0f172a !important;
+  --pop-text: #f8fafc !important;
+  --pop-muted: #94a3b8 !important;
+  --pop-border: #334155 !important;
+}
+
+body {
+  width: 300px;
+  margin: 0;
+  padding: 0;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  background-color: var(--pop-bg);
+  color: var(--pop-text);
+  font-size: 13px;
+}
+
+.popup-container {
+  padding: 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.popup-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.logo {
+  width: 28px;
+  height: 28px;
+}
+
+.title-group {
+  display: flex;
+  flex-direction: column;
+}
+
+.title-group h1 {
+  font-size: 15px;
+  font-weight: 700;
+  margin: 0;
+  color: var(--pop-primary);
+}
+
+.version {
+  font-size: 11px;
+  color: var(--pop-muted);
+}
+
+.status-card {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 10px 12px;
+  background-color: var(--pop-panel);
+  border: 1px solid var(--pop-border);
+  border-radius: 8px;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.status-indicator {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+}
+
+.status-indicator.active {
+  background-color: #10b981;
+}
+
+.status-indicator.inactive {
+  background-color: #ef4444;
+}
+
+.actions-list {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.btn {
+  width: 100%;
+  padding: 8px 12px;
+  border-radius: 6px;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+  border: none;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  box-sizing: border-box;
+}
+
+.btn-primary {
+  background-color: var(--pop-primary);
+  color: white;
+}
+
+.btn-primary:hover {
+  background-color: var(--pop-primary-hover);
+}
+
+.btn-secondary {
+  background-color: var(--pop-panel);
+  color: var(--pop-text);
+  border: 1px solid var(--pop-border);
+}
+
+.btn-secondary:hover {
+  background-color: var(--pop-border);
+}
+
+.btn-support {
+  background-color: #059669;
+  color: white;
+}
+
+.btn-support:hover {
+  background-color: #047857;
+}
+
+.popup-footer {
+  text-align: center;
+  font-size: 11px;
+  color: var(--pop-muted);
+  border-top: 1px solid var(--pop-border);
+  padding-top: 10px;
+}
